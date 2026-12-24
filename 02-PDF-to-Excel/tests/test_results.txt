@@ -1,0 +1,24 @@
+Run on 2026-12-24 (Linux, Python 3.13.18). Formulas recalculated with LibreOffice.
+
+$ python tests/verify.py
+PASS  PDF has five pages
+PASS  invoice count
+PASS  line count
+PASS  every extracted field of every line is correct
+PASS  printed invoice totals correct
+PASS  only the planted invoice fails reconciliation
+PASS  issues are exactly the planted problems
+PASS  grand total printed in PDF read correctly
+PASS  sum of printed invoice totals equals grand total
+PASS  line sum differs from grand total only by the planted EUR 10
+PASS  second PDF reader agrees on number of invoice totals
+
+0 failure(s)
+
+Other generator seeds (final code):
+seed 1: 0 failure(s)
+seed 7: 0 failure(s)
+seed 99: 0 failure(s)
+seed 2024: 0 failure(s)
+seed 5: 0 failure(s)
+seed 123: 0 failure(s)

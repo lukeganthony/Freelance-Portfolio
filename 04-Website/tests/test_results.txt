@@ -1,0 +1,36 @@
+PASS  desktop: no sideways scrolling
+PASS  desktop: links shown, menu button hidden
+PASS  desktop: empty form shows 3 errors
+PASS  desktop: bad email rejected
+PASS  desktop: success message
+PASS  desktop: form cleared
+PASS  desktop: no network requests from the form
+PASS  desktop: nothing kept in the browser
+PASS  desktop: only local files loaded
+PASS  desktop: no console errors []
+PASS  mobile: no sideways scrolling
+PASS  mobile: menu starts closed
+PASS  mobile: menu opens
+PASS  mobile: Escape closes menu
+PASS  mobile: empty form shows 3 errors
+PASS  mobile: bad email rejected
+PASS  mobile: success message
+PASS  mobile: form cleared
+PASS  mobile: no network requests from the form
+PASS  mobile: nothing kept in the browser
+PASS  mobile: only local files loaded
+PASS  mobile: no console errors []
+PASS  narrow: no sideways scrolling
+PASS  narrow: menu starts closed
+PASS  narrow: menu opens
+PASS  narrow: Escape closes menu
+PASS  narrow: empty form shows 3 errors
+PASS  narrow: bad email rejected
+PASS  narrow: success message
+PASS  narrow: form cleared
+PASS  narrow: no network requests from the form
+PASS  narrow: nothing kept in the browser
+PASS  narrow: only local files loaded
+PASS  narrow: no console errors []
+
+0 failure(s)

@@ -1,0 +1,167 @@
+Order ID,Order Date,Customer ID,Region,Product,Quantity,Unit Price,Total,Sales Rep
+ORD-1001,17/01/2026,CUST-018,Munster,Ballpoint Pens (box of 50),2,€12.75,"25,50 €",Rep B
+ORD-1002,09/08/2026,CUST-003,LEINSTER,LED Desk Lamp,2,34.50,69.00,Rep A
+ORD-1003,11 Oct 2026,CUST-027,MUNSTER,ballpoint pens,11,"€12,75","€140,25",Rep D
+ORD-1004,2026/06/28,CUST-018,Munster,ballpoint pens,7,€12.75,€89.25,Rep B
+ORD-1005,20.05.26,CUST-003,Ulster,Standing Desk,6,1249.00,EUR 7494.00,Rep A
+ORD-1006,"October 27, 2026",CUST-013,Leinster,LED Desk Lamp,6,"€34,50",EUR 207.00,Rep A
+ORD-1007,,CUST-018,Ulster,ergonomic chair,2,EUR 189.00,€ 378.00,Rep C
+ORD-1008,10/02/2026,CUST-039,Munster,Ball Point Pens x50,11,12.75 EUR,EUR 140.25,Rep B
+ORD-1009,17/10/2026,,Connacht,Ballpoint Pens (Box of 50),12,"€12,75",EUR 153.00,Rep A
+ORD-1010,22.10.26,CUST-021,Munster,A4 copy-paper (500 sheets),4,6.50 EUR,€ 26.00,Rep D
+ORD-1011,19 Oct 2026,CUST-035,Connacht,Office Chair - Ergonomic,12,EUR 189.00,,Rep D
+ORD-1012,14/09/2026,CUST-006,Leinster,Ergo Chair,9,€ 189.00,"€1.701,00",Rep A
+ORD-1013,21 Jul 2026,CUST-025, Ulster ,LED Desk Lamp,2,,,Rep C
+ORD-1143,12-08-2026,CUST-037,Ulster,Standing Desk,10,"1,249.00 EUR","€12,490.00",Rep D
+ORD-1014,28/06/2026,CUST-008,Connacht,Stand-up Desk,11,"€1,249.00","13.739,00 €",Rep D
+ORD-1015,2026/04/06,CUST-033,leinster,Standing Desk ,9,1249.00,11241.00,Rep C
+ORD-1016,2026-10-03,CUST-001,Connacht,Ergonomic Office Chair,9,EUR 189.00,"€1.701,00",-
+ORD-1017,"May 8, 2026",CUST-037,Leinster,Office Chair - Ergonomic,1,"€189,00",€189.00,Rep A
+ORD-1018,11 Mar 2026,CUST-031,Munster,LED Lamp,3,34.50 EUR,€ 103.50,Rep C
+ORD-1019,17.04.26,CUST-020,Ulster,PENS BALLPOINT,12,12.75 EUR,€153.00,Rep C
+ORD-1020,2026-01-15,CUST-038,MUNSTER,A4 Copy Paper (500 sheets),6,"6,50 €","39,00 €",Rep B
+ORD-1006,27.10.26,CUST-013,Leinster,Desk Lamp LED,6,EUR 34.50,"207,00 €",Rep A
+ORD-1021,"February 10, 2026",CUST-033, Munster ,A4 Paper 500,6,€ 6.50,39.00,Rep C
+ORD-1022,2026-05-09,CUST-031,Ulster,LED Desk Lamp,8,"34,50 €",-,Rep B
+ORD-1023,"February 1, 2026",CUST-007,LEINSTER,wireless mouse,8,"€24,99","€199,92",Rep D
+ORD-1024,22-08-2026,CUST-009,Ulster,Office Chair - Ergonomic,9,€ 189.00,"€1.701,00",Rep B
+ORD-1025,2026/02/24,CUST-004,Leinster,Wireless Mouse,9,€ 24.99,224.91 EUR,Rep A
+ORD-1140,11/09/2026,CUST-034,connacht,A4 Paper 500,5,6.50,€32.50,Rep A
+ORD-1026,04.02.26,CUST-011,Ulster,ergonomic chair,7,"€189,00","€1.323,00",Rep A
+ORD-1027,16-10-2026,CUST-032,Munster,Wireless Mouse,12,€24.99,299.88,
+ORD-1028,14 Jun 2026,CUST-004,Leinster,COPY PAPER A4,12,€ 6.50,€78.00,Rep D
+ORD-1029,09.02.26,CUST-039,Leinster,A4 Copy Paper (500 sheets),3,6.50,€ 19.50,Rep B
+ORD-1125,05-09-2026,CUST-029, Connacht ,Ballpoint Pens (box of 50),2,€ 12.75,25.50,Rep A
+ORD-1030,15/02/2026,CUST-027,Connacht,A4 copy-paper (500 sheets),10,"6,50 €",EUR 65.00,Rep C
+ORD-1031,2026-06-07,CUST-030,Connacht,Wireless-Mouse,3,24.99,74.97,Rep A
+ORD-1032,24-04-2026,CUST-033,Connacht,A4 Copy Paper (500 sheets),9,€ 6.50,EUR 58.50,Rep B
+ORD-1033,"June 8, 2026",CUST-040,LEINSTER,Wireless Mouse,9,€ 24.99,EUR 224.91,Rep C
+ORD-1106,"May 15, 2026",CUST-001,Ulster,STANDING  DESK,9,"€ 1,249.00",11241.00,Rep C
+ORD-1034,"March 25, 2026",CUST-018,Connacht,ballpoint pens,9,€ 12.75,"114,75 €",Rep B
+ORD-1035,"September 12, 2026",CUST-017,leinster,Stand-up Desk,9,"€1.249,00",EUR 11241.00,Rep A
+ORD-1028,14 Jun 2026,CUST-004,Leinster,COPY PAPER A4,12,€ 6.50,€78.00,Rep D
+ORD-1036,19 May 2026,CUST-011,Ulster,Ergonomic Office Chair,11,€189.00,"€2,079.00",Rep D
+ORD-1069,7 Oct 2026,CUST-031,Ulster,Standing Desk ,10,"1,249.00 EUR","€12.490,00",Rep D
+ORD-1037,11.10.26,CUST-003,Connacht,Ballpoint Pens (Box of 50),3,€12.75,EUR 38.25,Rep B
+ORD-1038,2026/04/22,CUST-016,Leinster,COPY PAPER A4,6,"€6,50",39.00 EUR,Rep C
+ORD-1039,2026-05-06,CUST-011,Munster,Ballpoint Pens (Box of 50),3,"12,75 €",EUR 38.25,N/A
+ORD-1040,12.05.26,CUST-018,Munster,Wireless Mouse,11,"€24,99",274.89 EUR,Rep A
+ORD-1041,"June 10, 2026",CUST-015,Munster,Wireless Mouse,6,N/A,EUR 149.94,Rep A
+ORD-1042,2026-07-03,CUST-033,Ulster,A4 Copy Paper (500 sheets),5,EUR 6.50,€ 32.50,Rep C
+ORD-1043,"March 1, 2026",N/A,Ulster,standing desk,1,"1,249.00 EUR",1249.00,Rep C
+ORD-1044,"October 27, 2026",CUST-013,Connacht,A4 Paper 500,,€6.50,45.50,Rep A
+ORD-1045,"April 15, 2026",CUST-024,Ulster,led desk lamp,11,34.50,,Rep A
+ORD-1046,07-06-2026,CUST-033,Connacht,A4 Paper 500,12,"6,50 €",EUR 78.00,Rep D
+ORD-1047,18 Jul 2026,CUST-012,Connacht,Ergonomic Office Chair,7,EUR 189.00,EUR 1323.00,Rep D
+ORD-1048,"June 18, 2026",CUST-030,Ulster,LED Desk Lamp,10,34.50,345.00 EUR,Rep D
+ORD-1049,2026/02/17,CUST-019,N/A,Ballpoint Pens (Box of 50),3,"12,75 €",EUR 38.25,Rep A
+ORD-1050,17 Jan 2026,CUST-003,Munster,Ergonomic Office Chair,3,189.00 EUR,€ 577.00,Rep D
+ORD-1051,20/07/2026,CUST-032,Ulster,Led Desk  Lamp,4,"34,50 €",€138.00,Rep B
+ORD-1052,27 Apr 2026,CUST-012,Ulster,A4 Copy Paper (500 sheets),7,"€6,50",€45.50,Rep A
+ORD-1053,3 Oct 2026,CUST-036,Connacht,Mouse (Wireless),-,24.99,274.89 EUR,Rep D
+ORD-1054,2026/03/27,CUST-031,Ulster,LED Desk Lamp,8,"€34,50","276,00 €",Rep C
+ORD-1055,"May 7, 2026",CUST-018,Ulster,led desk lamp,8,€ 34.50,EUR 276.00,Rep A
+ORD-1056,"March 16, 2026",CUST-010,munster,LED Desk Lamp,2,"34,50 €",€ 69.00,Rep D
+ORD-1057,2026/08/31,CUST-027,Leinster,Stand-up Desk,9,"1,249.00 EUR","€11.241,00",Rep B
+ORD-1058,26-10-2026,CUST-025,Ulster,ballpoint pens,1,"€12,75",12.75 EUR,Rep A
+ORD-1059,11/10/2026,CUST-039,munster,wireless mouse,9,24.99 EUR,224.91 EUR,Rep D
+ORD-1060,31 Jul 2026,CUST-011,Ulster,PENS BALLPOINT,11,€12.75,140.25 EUR,Rep B
+ORD-1061,16/02/2026,CUST-028,Munster,Ballpoint Pens (Box of 50),1,EUR 12.75,12.75 EUR,Rep D
+ORD-1062,26-06-2026,CUST-025,Connacht,Wireless Mouse,6,24.99 EUR,€149.94,Rep D
+ORD-1063,29/04/2026,CUST-005,Leinster,A4 Copy Paper (500 sheets),6,"€6,50",€39.00,Rep A
+ORD-1062,26-06-2026,CUST-025,Connacht,Mouse (Wireless),6,24.99,149.94,Rep D
+ORD-1031,2026-06-07,CUST-030,Connacht,Wireless-Mouse,3,24.99,74.97,Rep A
+ORD-1064,"September 4, 2026",CUST-008, Munster ,ergonomic chair,3,"€189,00",-,Rep D
+ORD-1065,4 Mar 2026,CUST-011,Connacht,Ballpoint Pens (Box of 50),12,EUR 12.75,153.00,Rep A
+ORD-1066,"April 16, 2026",CUST-005,Munster,wireless mouse,7,"€24,99","174,93 €",Rep A
+ORD-1067,2026-01-26,CUST-023,ulster,COPY PAPER A4,10,"6,50 €",EUR 65.00,Rep C
+ORD-1075,10/06/2026,CUST-017,Munster,WIRELESS MOUSE,5,"€24,99","€124,95",Rep A
+ORD-1068,14.08.26,CUST-024,Ulster,Wireless Mouse,2,"24,99 €",49.98,Rep B
+ORD-1069,2026/10/07,CUST-031,Ulster,Standing Desk ,10,1249.00,EUR 12490.00,Rep D
+ORD-1070,27 May 2026,CUST-029,Munster,ERGONOMIC OFFICE CHAIR,2,"189,00 €",378.00 EUR,Rep D
+ORD-1071,2026/04/08,CUST-032,Munster,wireless mouse,6,EUR 24.99,EUR 149.94,Rep C
+ORD-1072,16/10/2026,CUST-001,Munster,Ballpoint Pens (box of 50),5,12.75 EUR,73.75,Rep A
+ORD-1073,2026-09-05,CUST-032,Ulster,ergonomic chair,12,,"2,268.00 EUR",Rep A
+ORD-1074,29.10.26,CUST-024,Ulster,Standing Desk ,11,1249.00,EUR 13739.00,Rep C
+ORD-1075,"June 10, 2026",CUST-017,Munster,Wireless Mouse,5,EUR 24.99,€124.95,Rep A
+ORD-1076,"April 13, 2026",CUST-014,Ulster,PENS BALLPOINT,3,"€12,75",38.25,Rep C
+ORD-1077,,CUST-015,CONNACHT,A4 Copy Paper (500 sheets),4,"6,50 €",26.00,Rep B
+ORD-1078,2026/06/03,CUST-009,Ulster,A4 Copy Paper (500 sheets),9,6.50,EUR 58.50,Rep A
+ORD-1079,2026-04-09,CUST-004, Connacht ,Wireless Mouse,6,24.99 EUR,149.94 EUR,Rep D
+ORD-1080,23/03/2026,CUST-010,Connacht,Ballpoint Pens (Box of 50),1,12.75,"€12,75",Rep A
+ORD-1081,,CUST-034,Ulster,led desk lamp,10,"€34,50",345.00,Rep D
+ORD-1082,"February 4, 2026",CUST-040,LEINSTER,Standing Desk,10,EUR 1249.00,"12.490,00 €",Rep B
+ORD-1083,12.02.26,CUST-011,,Ergo Chair,9,189.00,"1,701.00 EUR",Rep D
+ORD-1084,29-05-2026,CUST-030,Leinster,Ergo Chair,5,189.00,"945,00 €",Rep B
+ORD-1085,04-03-2026,CUST-035,munster,Ergonomic Office Chair,7,€189.00,"€1,323.00",Rep B
+ORD-1086,23.10.26,CUST-019,Ulster,Led Desk  Lamp,12,EUR 34.50,"414,00 €",Rep A
+ORD-1087,8 Oct 2026,CUST-032,Ulster,Standing Desk,,"1,249.00 EUR","11.241,00 €",Rep A
+ORD-1088,20 Feb 2026,CUST-015, Leinster ,Standing Desk,1,"€1.249,00","€1.249,00",N/A
+ORD-1089,2026-05-27,CUST-012,Ulster,Ball Point Pens x50,8,EUR 12.75,102.00 EUR,Rep D
+ORD-1090,28-03-2026,CUST-022,Ulster,Ballpoint Pens (box of 50),2,12.75 EUR,"€25,50",Rep D
+ORD-1091,2026-02-19,CUST-021,Connacht,A4 Paper 500,8,"€6,50",52.00,Rep C
+ORD-1092,09/10/2026,CUST-030,Ulster,COPY PAPER A4,11,EUR 6.50,71.50,Rep A
+ORD-1135,17/10/2026,CUST-002,Connacht,led desk lamp,10,"34,50 €","€345,00",Rep A
+ORD-1093,31-01-2026,CUST-014, Connacht ,Ball Point Pens x50,8,"12,75 €",102.00 EUR,Rep B
+ORD-1094,2026-03-27,CUST-020,Leinster,LED Desk Lamp,4,N/A,€138.00,Rep D
+ORD-1095,24.03.26,CUST-032,Connacht,A4 Paper 500,11,6.50 EUR,€ 71.50,Rep C
+ORD-1096,12-04-2026,CUST-039,Munster,Office Chair - Ergonomic,7,,"€1.323,00",Rep A
+ORD-1097,06.06.26,CUST-038,Ulster,COPY PAPER A4,5,6.50 EUR,EUR 32.50,Rep B
+ORD-1098,26 Aug 2026,CUST-021,Munster,Desk Lamp LED,7,€ 34.50,"€241,50",Rep B
+ORD-1099,04.09.26,CUST-025,Ulster,A4 Copy Paper (500 sheets),6,€ 6.50,39.00,Rep B
+ORD-1100,"August 18, 2026",CUST-007,Ulster,Standing Desk,N/A,"1,249.00 EUR","€2.498,00",Rep A
+ORD-1101,"September 2, 2026",CUST-017,Connacht,Ergonomic Office Chair,2,"€189,00",EUR 378.00,Rep D
+ORD-1102,N/A,CUST-032,Leinster,Led Desk  Lamp,7,"34,50 €",EUR 241.50,Rep A
+ORD-1103,15/08/2026,CUST-007,LEINSTER,Ballpoint Pens (box of 50),2,EUR 12.75,€25.50,Rep D
+ORD-1104,15 Jul 2026,CUST-028,Munster,Stand-up Desk,6,1249.00,"7.494,00 €",Rep B
+ORD-1105,14.02.26,CUST-040,Ulster,ERGONOMIC OFFICE CHAIR,3,€ 189.00,€ 567.00,Rep B
+ORD-1115,31.10.26,CUST-025,Connacht,Ball Point Pens x50,5,"€12,75",€ 63.75,Rep A
+ORD-1106,"May 15, 2026",CUST-001,Ulster,STANDING  DESK,8,"€ 1,249.00","€9,992.00",Rep C
+ORD-1107,2026/06/07,CUST-028,Connacht,standing desk,10,"€ 1,249.00","12,490.00 EUR",Rep D
+ORD-1108,"July 19, 2026",CUST-037,Connacht,a4 copy paper,4,€6.50,"€26,00",Rep C
+ORD-1109,2026/10/21,CUST-004,Ulster,Standing Desk,1,1249.00,"€1.249,00",Rep C
+ORD-1110,13-05-2026,CUST-009,Leinster,Ball Point Pens x50,4,€12.75,51.00,Rep A
+ORD-1111,05/06/2026,CUST-021,Ulster,Ergonomic Office Chair,2,"€189,00",378.00,Rep B
+ORD-1112,2026/09/18,CUST-018,Munster,Stand-up Desk,9,"€1.249,00",EUR 11241.00,Rep C
+ORD-1113,2026/09/01,CUST-005,Munster,Standing Desk ,2,"1.249,00 €",N/A,Rep B
+ORD-1114,20 Feb 2026,CUST-026,Leinster,LED Desk Lamp,6,34.50 EUR,EUR 207.00,Rep C
+ORD-1115,"October 31, 2026",CUST-025,Connacht,Ballpoint Pens (Box of 50),5,12.75 EUR,€63.75,Rep A
+ORD-1116,"April 28, 2026",CUST-005,N/A,Desk Lamp LED,6,€34.50,€ 207.00,Rep C
+ORD-1117,05.03.26,CUST-007,Munster,Stand-up Desk,8,EUR 1249.00,"9.992,00 €",Rep B
+ORD-1118,"August 7, 2026",CUST-038,Munster,Ballpoint Pens (Box of 50),9,,,Rep D
+ORD-1119,13/07/2026,CUST-014,Ulster,standing desk,1,"€1,249.00","1.249,00 €",Rep D
+ORD-1120,2026-02-05,CUST-026,Connacht,Ball Point Pens x50,6,€12.75,"76,50 €",Rep B
+ORD-1038,2026/04/22,CUST-016,Leinster,COPY PAPER A4,7,"€6,50","€45,50",Rep C
+ORD-1119,13/07/2026,CUST-014,Ulster,standing desk,1,"€1,249.00","1.249,00 €",Rep D
+ORD-1121,15/01/2026,CUST-004,Connacht,PENS BALLPOINT,10,€ 12.75,€127.50,Rep B
+ORD-1122,2026/04/25,CUST-015,,LED Lamp,4,€34.50,EUR 138.00,Rep B
+ORD-1123,"October 8, 2026",CUST-017,Munster,Ergonomic Office Chair,3,€ 189.00,€567.00,Rep A
+ORD-1124,2026-06-19,CUST-002,Munster,Ergonomic Office Chair,10,"189,00 €","1,900.00 EUR",Rep C
+ORD-1125,05.09.26,CUST-029, Connacht ,PENS BALLPOINT,2,€ 12.75,25.50,Rep A
+ORD-1126,2026/08/27,CUST-002, Leinster ,Desk Lamp LED,5,34.50 EUR,"172,50 €",Rep D
+ORD-1029,09.02.26,CUST-039,Leinster,A4 Copy Paper (500 sheets),3,6.50,€ 19.50,Rep B
+ORD-1127,15/02/2026,CUST-021,Munster,wireless mouse,2,24.99,"49,98 €",Rep A
+ORD-1128,19 Jul 2026,CUST-039,Connacht,PENS BALLPOINT,,12.75 EUR,€76.50,Rep D
+ORD-1129,14/10/2026,CUST-014,N/A,A4 Paper 500,11,EUR 6.50,"€71,50",Rep D
+ORD-1130,"February 22, 2026",CUST-021,Ulster,wireless mouse,12,EUR 24.99,N/A,Rep C
+ORD-1131,2026-02-20,CUST-006,Leinster,Mouse (Wireless),2,"24,99 €",EUR 49.98,Rep D
+ORD-1132,19.10.26,CUST-036,Connacht,led desk lamp,1,"€34,50","34,50 €",Rep A
+ORD-1133,2026-01-31,CUST-019,connacht,WIRELESS MOUSE,12,24.99,€ 299.88,Rep C
+ORD-1134,2026/07/03,CUST-036,Connacht,ergonomic chair,2,,€ 378.00,Rep A
+ORD-1135,17/10/2026,CUST-002,Connacht,led desk lamp,10,"34,50 €","€345,00",Rep A
+ORD-1136,2026-01-08,CUST-012,Munster,Standing Desk,6,"1.249,00 €","7.494,00 €",Rep D
+ORD-1107,2026/06/07,CUST-028,Connacht,standing desk,10,"€ 1,249.00","12,490.00 EUR",Rep D
+ORD-1137,03.10.26,CUST-014,Ulster,a4 copy paper,12,€ 6.50,EUR 78.00,Rep D
+ORD-1138,2026/02/17,CUST-004,munster,STANDING  DESK,10,"€1,249.00","12.490,00 €",Rep B
+ORD-1139,10-09-2026,CUST-039,ulster,Ballpoint Pens (Box of 50),7,"€12,75",89.25,Rep D
+ORD-1140,11/09/2026,CUST-034,connacht,A4 Paper 500,5,6.50,€32.50,Rep A
+ORD-1141,2026-05-15,CUST-019,connacht,Office Chair - Ergonomic,3,"189,00 €",567.00 EUR,Rep A
+ORD-1142,02.05.26,CUST-033,CONNACHT,Led Desk  Lamp,12,€34.50,414.00 EUR,Rep A
+ORD-1143,12-08-2026,CUST-037,Ulster,Standing Desk,10,"1,249.00 EUR","€12,490.00",Rep D
+ORD-1144,2026/08/28,CUST-024,Leinster,Ergonomic Office Chair,10,€ 189.00,"1,890.00 EUR",Rep D
+ORD-1145,26-07-2026,CUST-020,Connacht,LED Desk Lamp,2,€34.50,69.00,Rep B
+ORD-1146,14/04/2026,CUST-023, Connacht ,LED Desk Lamp,9,€ 34.50,EUR 310.50,Rep B
+ORD-1147,2026/02/12,CUST-012,,ERGONOMIC OFFICE CHAIR,11,"€189,00",2079.00,Rep D
+ORD-1148,2026-06-19,CUST-021,Munster,Desk Lamp LED,11,34.50 EUR,"379,50 €",Rep D
+ORD-1149,02.02.26,,Leinster,Stand-up Desk,10,"€1,249.00","€12,490.00",Rep C
+ORD-1150,20 Feb 2026,CUST-040,Ulster,STANDING  DESK,2,"€1.249,00","2.498,00 €",

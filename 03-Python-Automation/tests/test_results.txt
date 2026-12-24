@@ -1,0 +1,23 @@
+Python 3.13.18 on linux
+
+$ python -m unittest discover -s tests -v
+test_blocked_category_folder_is_reported (test_organiser.OrganiserTests.test_blocked_category_folder_is_reported) ... ok
+test_command_line_exit_codes (test_organiser.OrganiserTests.test_command_line_exit_codes) ... ok
+test_copies_every_file_and_originals_are_unchanged (test_organiser.OrganiserTests.test_copies_every_file_and_originals_are_unchanged) ... ok
+test_corrupted_copy_is_detected (test_organiser.OrganiserTests.test_corrupted_copy_is_detected) ... ok
+test_dry_run_writes_nothing_and_matches_real_run (test_organiser.OrganiserTests.test_dry_run_writes_nothing_and_matches_real_run) ... ok
+test_duplicate_names_are_kept_separately (test_organiser.OrganiserTests.test_duplicate_names_are_kept_separately) ... ok
+test_existing_file_is_never_overwritten (test_organiser.OrganiserTests.test_existing_file_is_never_overwritten) ... ok
+test_extensions_and_categories (test_organiser.OrganiserTests.test_extensions_and_categories) ... ok
+test_failed_copy_leaves_no_partial_file_and_others_continue (test_organiser.OrganiserTests.test_failed_copy_leaves_no_partial_file_and_others_continue) ... ok
+test_interrupt_leaves_no_partial_file (test_organiser.OrganiserTests.test_interrupt_leaves_no_partial_file) ... ok
+test_names_differing_only_by_case_do_not_collide (test_organiser.OrganiserTests.test_names_differing_only_by_case_do_not_collide) ... ok
+test_report_lists_every_file_and_blocks_formulas (test_organiser.OrganiserTests.test_report_lists_every_file_and_blocks_formulas) ... ok
+test_second_run_makes_no_new_copies (test_organiser.OrganiserTests.test_second_run_makes_no_new_copies) ... ok
+test_symlinks_are_not_followed (test_organiser.OrganiserTests.test_symlinks_are_not_followed) ... ok
+test_unsafe_folder_choices_are_refused (test_organiser.OrganiserTests.test_unsafe_folder_choices_are_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.094s
+
+OK

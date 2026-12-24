@@ -1,0 +1,820 @@
+{
+ "invoices": [
+  {
+   "number": "INV-2026-001",
+   "date": "2026-01-16",
+   "customer": "Bramblewick Demo Supplies Ltd",
+   "lines": [
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 9,
+     "unit_price": 45.0,
+     "total": 405.0
+    },
+    {
+     "description": "Roll-up display banner",
+     "quantity": 8,
+     "unit_price": 89.0,
+     "total": 712.0
+    },
+    {
+     "description": "Window vinyl sticker",
+     "quantity": 4,
+     "unit_price": 18.5,
+     "total": 74.0
+    }
+   ],
+   "total": 1191.0
+  },
+  {
+   "number": "INV-2026-002",
+   "date": "2026-01-29",
+   "customer": "Pellinor Mock Logistics",
+   "lines": [
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 2,
+     "unit_price": 55.0,
+     "total": 110.0
+    },
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 3,
+     "unit_price": 45.0,
+     "total": 135.0
+    },
+    {
+     "description": "Roll-up display banner",
+     "quantity": 8,
+     "unit_price": 89.0,
+     "total": 712.0
+    },
+    {
+     "description": "Exhibition stand hire including delivery, assembly and collection",
+     "quantity": 20,
+     "unit_price": 1150.0,
+     "total": 23000.0
+    },
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 18,
+     "unit_price": 45.0,
+     "total": 810.0
+    },
+    {
+     "description": "Roll-up display banner",
+     "quantity": 18,
+     "unit_price": 89.0,
+     "total": 1602.0
+    },
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 8,
+     "unit_price": 55.0,
+     "total": 440.0
+    }
+   ],
+   "total": 26809.0
+  },
+  {
+   "number": "INV-2026-003",
+   "date": "2026-02-11",
+   "customer": "Bramblewick Demo Supplies Ltd",
+   "lines": [
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 6,
+     "unit_price": 45.0,
+     "total": 270.0
+    },
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 11,
+     "unit_price": 55.0,
+     "total": 605.0
+    },
+    {
+     "description": "Business cards (box of 500)",
+     "quantity": 5,
+     "unit_price": 32.0,
+     "total": 160.0
+    },
+    {
+     "description": "Roll-up display banner",
+     "quantity": 11,
+     "unit_price": 89.0,
+     "total": 979.0
+    },
+    {
+     "description": "Branded tote bag",
+     "quantity": 3,
+     "unit_price": 6.75,
+     "total": 20.25
+    }
+   ],
+   "total": 2034.25
+  },
+  {
+   "number": "INV-2026-004",
+   "date": "2026-02-23",
+   "customer": "Thistledown Fiction & Co",
+   "lines": [
+    {
+     "description": "A5 spiral notebook",
+     "quantity": 20,
+     "unit_price": 3.2,
+     "total": 64.0
+    },
+    {
+     "description": "Business cards (box of 500)",
+     "quantity": 2,
+     "unit_price": 32.0,
+     "total": 64.0
+    },
+    {
+     "description": "Full-colour event programme, 24 pages, saddle stitched, with matte laminated cover",
+     "quantity": 18,
+     "unit_price": 2.85,
+     "total": 51.3
+    },
+    {
+     "description": "Branded tote bag",
+     "quantity": 13,
+     "unit_price": 6.75,
+     "total": 87.75
+    },
+    {
+     "description": "Branded tote bag",
+     "quantity": 18,
+     "unit_price": 6.75,
+     "total": 121.5
+    }
+   ],
+   "total": 388.55
+  },
+  {
+   "number": "INV-2026-005",
+   "date": "2026-03-07",
+   "customer": "Marrowgate Test Traders",
+   "lines": [
+    {
+     "description": "A5 spiral notebook",
+     "quantity": 19,
+     "unit_price": 3.2,
+     "total": 60.8
+    },
+    {
+     "description": "Roll-up display banner",
+     "quantity": 3,
+     "unit_price": 89.0,
+     "total": 267.0
+    },
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 8,
+     "unit_price": 45.0,
+     "total": 360.0
+    },
+    {
+     "description": "Business cards (box of 500)",
+     "quantity": 3,
+     "unit_price": 32.0,
+     "total": 96.0
+    },
+    {
+     "description": "Roll-up display banner",
+     "quantity": 4,
+     "unit_price": 89.0,
+     "total": 356.0
+    },
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 9,
+     "unit_price": 55.0,
+     "total": 495.0
+    },
+    {
+     "description": "Full-colour event programme, 24 pages, saddle stitched, with matte laminated cover",
+     "quantity": 12,
+     "unit_price": 2.85,
+     "total": 34.2
+    }
+   ],
+   "total": 1669.0
+  },
+  {
+   "number": "INV-2026-006",
+   "date": "2026-03-23",
+   "customer": "Thistledown Fiction & Co",
+   "lines": [
+    {
+     "description": "Roll-up display banner",
+     "quantity": 9,
+     "unit_price": 89.0,
+     "total": 801.0
+    },
+    {
+     "description": "Branded tote bag",
+     "quantity": 20,
+     "unit_price": 6.75,
+     "total": 135.0
+    },
+    {
+     "description": "Window vinyl sticker",
+     "quantity": 18,
+     "unit_price": 18.5,
+     "total": 333.0
+    },
+    {
+     "description": "Roll-up display banner",
+     "quantity": 6,
+     "unit_price": 89.0,
+     "total": 534.0
+    },
+    {
+     "description": "Full-colour event programme, 24 pages, saddle stitched, with matte laminated cover",
+     "quantity": 13,
+     "unit_price": 2.85,
+     "total": 37.05
+    }
+   ],
+   "total": 1840.05
+  },
+  {
+   "number": "INV-2026-007",
+   "date": "2026-04-09",
+   "customer": "Quillfen Sample Studios",
+   "lines": [
+    {
+     "description": "Roll-up display banner",
+     "quantity": 11,
+     "unit_price": 89.0,
+     "total": 979.0
+    },
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 8,
+     "unit_price": 45.0,
+     "total": 360.0
+    },
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 11,
+     "unit_price": 45.0,
+     "total": 495.0
+    },
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 9,
+     "unit_price": 55.0,
+     "total": 495.0
+    },
+    {
+     "description": "Branded tote bag",
+     "quantity": 7,
+     "unit_price": 6.75,
+     "total": 47.25
+    },
+    {
+     "description": "A5 spiral notebook",
+     "quantity": 7,
+     "unit_price": 3.2,
+     "total": 22.4
+    },
+    {
+     "description": "Full-colour event programme, 24 pages, saddle stitched, with matte laminated cover",
+     "quantity": 13,
+     "unit_price": 2.85,
+     "total": 37.05
+    }
+   ],
+   "total": 2435.7
+  },
+  {
+   "number": "INV-2026-008",
+   "date": "2026-04-19",
+   "customer": "Quillfen Sample Studios",
+   "lines": [
+    {
+     "description": "Window vinyl sticker",
+     "quantity": 8,
+     "unit_price": 18.5,
+     "total": 148.0
+    },
+    {
+     "description": "Exhibition stand hire including delivery, assembly and collection",
+     "quantity": 18,
+     "unit_price": 1150.0,
+     "total": 20700.0
+    },
+    {
+     "description": "Business cards (box of 500)",
+     "quantity": 19,
+     "unit_price": 32.0,
+     "total": 608.0
+    },
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 19,
+     "unit_price": 55.0,
+     "total": 1045.0
+    },
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 12,
+     "unit_price": 55.0,
+     "total": 660.0
+    }
+   ],
+   "total": 23161.0
+  },
+  {
+   "number": "INV-2026-009",
+   "date": "2026-05-04",
+   "customer": "Pellinor Mock Logistics",
+   "lines": [
+    {
+     "description": "Full-colour event programme, 24 pages, saddle stitched, with matte laminated cover",
+     "quantity": 3,
+     "unit_price": 2.85,
+     "total": 8.55
+    },
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 4,
+     "unit_price": 45.0,
+     "total": 180.0
+    },
+    {
+     "description": "Window vinyl sticker",
+     "quantity": 6,
+     "unit_price": 18.5,
+     "total": 111.0
+    },
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 20,
+     "unit_price": 55.0,
+     "total": 1100.0
+    },
+    {
+     "description": "Branded tote bag",
+     "quantity": 13,
+     "unit_price": 6.75,
+     "total": 87.75
+    },
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 20,
+     "unit_price": 55.0,
+     "total": 1100.0
+    },
+    {
+     "description": "Full-colour event programme, 24 pages, saddle stitched, with matte laminated cover",
+     "quantity": 17,
+     "unit_price": 2.85,
+     "total": 48.45
+    }
+   ],
+   "total": 2635.75
+  },
+  {
+   "number": "INV-2026-010",
+   "date": "2026-05-20",
+   "customer": "Quillfen Sample Studios",
+   "lines": [
+    {
+     "description": "Branded tote bag",
+     "quantity": 18,
+     "unit_price": 6.75,
+     "total": 121.5
+    },
+    {
+     "description": "Business cards (box of 500)",
+     "quantity": 11,
+     "unit_price": 32.0,
+     "total": 352.0
+    },
+    {
+     "description": "Branded tote bag",
+     "quantity": 10,
+     "unit_price": 6.75,
+     "total": 67.5
+    }
+   ],
+   "total": 541.0
+  },
+  {
+   "number": "INV-2026-011",
+   "date": "2026-06-05",
+   "customer": "Pellinor Mock Logistics",
+   "lines": [
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 9,
+     "unit_price": 45.0,
+     "total": 405.0
+    },
+    {
+     "description": "Exhibition stand hire including delivery, assembly and collection",
+     "quantity": 6,
+     "unit_price": 1150.0,
+     "total": 6900.0
+    },
+    {
+     "description": "Exhibition stand hire including delivery, assembly and collection",
+     "quantity": 4,
+     "unit_price": 1150.0,
+     "total": 4600.0
+    },
+    {
+     "description": "Business cards (box of 500)",
+     "quantity": 17,
+     "unit_price": 32.0,
+     "total": 544.0
+    },
+    {
+     "description": "Roll-up display banner",
+     "quantity": 5,
+     "unit_price": 89.0,
+     "total": 445.0
+    },
+    {
+     "description": "A5 spiral notebook",
+     "quantity": 6,
+     "unit_price": 3.2,
+     "total": 19.2
+    }
+   ],
+   "total": 12913.2
+  },
+  {
+   "number": "INV-2026-012",
+   "date": "2026-06-14",
+   "customer": "Bramblewick Demo Supplies Ltd",
+   "lines": [
+    {
+     "description": "A5 spiral notebook",
+     "quantity": 16,
+     "unit_price": 3.2,
+     "total": 51.2
+    },
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 4,
+     "unit_price": 45.0,
+     "total": 180.0
+    },
+    {
+     "description": "A5 spiral notebook",
+     "quantity": 10,
+     "unit_price": 3.2,
+     "total": 32.0
+    }
+   ],
+   "total": 263.2
+  },
+  {
+   "number": "INV-2026-013",
+   "date": "2026-07-03",
+   "customer": "Quillfen Sample Studios",
+   "lines": [
+    {
+     "description": "Branded tote bag",
+     "quantity": 3,
+     "unit_price": 6.75,
+     "total": 20.25
+    },
+    {
+     "description": "Full-colour event programme, 24 pages, saddle stitched, with matte laminated cover",
+     "quantity": 3,
+     "unit_price": 2.85,
+     "total": 8.55
+    },
+    {
+     "description": "Exhibition stand hire including delivery, assembly and collection",
+     "quantity": 5,
+     "unit_price": 1150.0,
+     "total": 5750.0
+    },
+    {
+     "description": "Window vinyl sticker",
+     "quantity": 16,
+     "unit_price": 18.5,
+     "total": 296.0
+    }
+   ],
+   "total": 6074.8
+  },
+  {
+   "number": "INV-2026-014",
+   "date": "2026-07-17",
+   "customer": "Osterby Example Cafe",
+   "lines": [
+    {
+     "description": "Exhibition stand hire including delivery, assembly and collection",
+     "quantity": 20,
+     "unit_price": 1150.0,
+     "total": 23000.0
+    },
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 7,
+     "unit_price": 55.0,
+     "total": 385.0
+    },
+    {
+     "description": "Exhibition stand hire including delivery, assembly and collection",
+     "quantity": 7,
+     "unit_price": 1150.0,
+     "total": 8050.0
+    },
+    {
+     "description": "Business cards (box of 500)",
+     "quantity": 13,
+     "unit_price": 32.0,
+     "total": 416.0
+    },
+    {
+     "description": "A5 spiral notebook",
+     "quantity": 15,
+     "unit_price": 3.2,
+     "total": 48.0
+    }
+   ],
+   "total": 31899.0
+  },
+  {
+   "number": "INV-2026-015",
+   "date": "2026-07-31",
+   "customer": "Quillfen Sample Studios",
+   "lines": [
+    {
+     "description": "Roll-up display banner",
+     "quantity": 8,
+     "unit_price": 89.0,
+     "total": 712.0
+    },
+    {
+     "description": "Branded tote bag",
+     "quantity": 11,
+     "unit_price": 6.75,
+     "total": 74.25
+    },
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 19,
+     "unit_price": 45.0,
+     "total": 855.0
+    }
+   ],
+   "total": 1641.25
+  },
+  {
+   "number": "INV-2026-016",
+   "date": "2026-08-14",
+   "customer": "Quillfen Sample Studios",
+   "lines": [
+    {
+     "description": "Roll-up display banner",
+     "quantity": 1,
+     "unit_price": 89.0,
+     "total": 89.0
+    },
+    {
+     "description": "Branded tote bag",
+     "quantity": 2,
+     "unit_price": 6.75,
+     "total": 13.5
+    },
+    {
+     "description": "Roll-up display banner",
+     "quantity": 3,
+     "unit_price": 89.0,
+     "total": 267.0
+    },
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 11,
+     "unit_price": 45.0,
+     "total": 495.0
+    },
+    {
+     "description": "Branded tote bag",
+     "quantity": 17,
+     "unit_price": 6.75,
+     "total": 114.75
+    },
+    {
+     "description": "Roll-up display banner",
+     "quantity": 9,
+     "unit_price": 89.0,
+     "total": 801.0
+    },
+    {
+     "description": "Full-colour event programme, 24 pages, saddle stitched, with matte laminated cover",
+     "quantity": 7,
+     "unit_price": 2.85,
+     "total": 19.95
+    }
+   ],
+   "total": 1800.2
+  },
+  {
+   "number": "INV-2026-017",
+   "date": "2026-08-20",
+   "customer": "Osterby Example Cafe",
+   "lines": [
+    {
+     "description": "Full-colour event programme, 24 pages, saddle stitched, with matte laminated cover",
+     "quantity": 8,
+     "unit_price": 2.85,
+     "total": 22.8
+    },
+    {
+     "description": "Full-colour event programme, 24 pages, saddle stitched, with matte laminated cover",
+     "quantity": 14,
+     "unit_price": 2.85,
+     "total": 39.9
+    },
+    {
+     "description": "Roll-up display banner",
+     "quantity": 4,
+     "unit_price": 89.0,
+     "total": 356.0
+    },
+    {
+     "description": "Branded tote bag",
+     "quantity": 14,
+     "unit_price": 6.75,
+     "total": 94.5
+    },
+    {
+     "description": "A5 spiral notebook",
+     "quantity": 14,
+     "unit_price": 3.2,
+     "total": 44.8
+    },
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 15,
+     "unit_price": 55.0,
+     "total": 825.0
+    },
+    {
+     "description": "Printed flyers (pack of 250)",
+     "quantity": 4,
+     "unit_price": 45.0,
+     "total": 180.0
+    }
+   ],
+   "total": 1563.0
+  },
+  {
+   "number": "INV-2026-018",
+   "date": "2026-09-10",
+   "customer": "Quillfen Sample Studios",
+   "lines": [
+    {
+     "description": "Branded tote bag",
+     "quantity": 8,
+     "unit_price": 6.75,
+     "total": 54.0
+    },
+    {
+     "description": "Roll-up display banner",
+     "quantity": 7,
+     "unit_price": 89.0,
+     "total": 623.0
+    },
+    {
+     "description": "Exhibition stand hire including delivery, assembly and collection",
+     "quantity": 15,
+     "unit_price": 1150.0,
+     "total": 17250.0
+    },
+    {
+     "description": "Window vinyl sticker",
+     "quantity": 14,
+     "unit_price": 18.5,
+     "total": 259.0
+    },
+    {
+     "description": "Window vinyl sticker",
+     "quantity": 9,
+     "unit_price": 18.5,
+     "total": 166.5
+    }
+   ],
+   "total": 18352.5
+  },
+  {
+   "number": "INV-2026-019",
+   "date": "2026-09-18",
+   "customer": "Quillfen Sample Studios",
+   "lines": [
+    {
+     "description": "Full-colour event programme, 24 pages, saddle stitched, with matte laminated cover",
+     "quantity": 18,
+     "unit_price": 2.85,
+     "total": 51.3
+    },
+    {
+     "description": "Branded tote bag",
+     "quantity": 2,
+     "unit_price": 6.75,
+     "total": 13.5
+    },
+    {
+     "description": "Exhibition stand hire including delivery, assembly and collection",
+     "quantity": 1,
+     "unit_price": 1150.0,
+     "total": 1150.0
+    }
+   ],
+   "total": 1214.8
+  },
+  {
+   "number": "INV-2026-020",
+   "date": "2026-10-01",
+   "customer": "Osterby Example Cafe",
+   "lines": [
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 16,
+     "unit_price": 55.0,
+     "total": 880.0
+    },
+    {
+     "description": "Full-colour event programme, 24 pages, saddle stitched, with matte laminated cover",
+     "quantity": 7,
+     "unit_price": 2.85,
+     "total": 19.95
+    },
+    {
+     "description": "Design consultation (hour)",
+     "quantity": 2,
+     "unit_price": 55.0,
+     "total": 110.0
+    },
+    {
+     "description": "Window vinyl sticker",
+     "quantity": 13,
+     "unit_price": 18.5,
+     "total": 240.5
+    }
+   ],
+   "total": 1250.45
+  }
+ ],
+ "planted": [
+  [
+   1,
+   1,
+   "quantity",
+   ""
+  ],
+  [
+   6,
+   4,
+   "unit_price",
+   ""
+  ],
+  [
+   17,
+   0,
+   "total",
+   ""
+  ],
+  [
+   19,
+   0,
+   "unit_price",
+   "TBC"
+  ],
+  [
+   3,
+   3,
+   "quantity",
+   "?"
+  ],
+  [
+   10,
+   5,
+   "wrong_total",
+   "\u20ac29.20"
+  ],
+  [
+   11,
+   null,
+   "date",
+   ""
+  ],
+  [
+   3,
+   null,
+   "customer",
+   ""
+  ]
+ ]
+}

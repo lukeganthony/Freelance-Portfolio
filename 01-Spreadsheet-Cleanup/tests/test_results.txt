@@ -1,0 +1,42 @@
+Run on 2026-12-24 (Linux, Python 3.13.18). Formulas recalculated with LibreOffice.
+
+$ python tests/verify.py --recalculated
+PASS  money '€1,234.50' -> 1234.5
+PASS  money '1.234,50 €' -> 1234.5
+PASS  money 'EUR 6.50' -> 6.5
+PASS  money '1,249.00 EUR' -> 1249.0
+PASS  money '12,75' -> 12.75
+PASS  money '$10.00' -> None
+PASS  money '£10' -> None
+PASS  money '-5' -> None
+PASS  money 'abc' -> None
+PASS  date '2026-03-04'
+PASS  date '04/03/2026'
+PASS  date '04-03-2026'
+PASS  date '04.03.26'
+PASS  date '4 Mar 2026'
+PASS  date 'March 4, 2026'
+PASS  date '2026/03/04'
+PASS  impossible date rejected
+PASS  unknown product rejected
+PASS  dataset has at least 100 rows
+PASS  rows reconcile: received = kept + removed
+PASS  original data preserved
+PASS  every true order is present
+PASS  planted duplicates removed (14)
+PASS  only the 2 conflicting IDs repeat, all flagged
+PASS  cleaned values match ground truth
+PASS  planted wrong totals flagged (3)
+PASS  status matches notes
+PASS  header frozen and filter on
+PASS  date and euro formats applied
+PASS  summary chart present
+PASS  confirmed sales KPI
+PASS  review value KPI
+PASS  row count KPIs
+PASS  product and month breakdowns both add to the KPI
+PASS  no formula errors
+
+0 failure(s)
+
+Also run with generator seeds 1, 7, 99 and 2024 (final code): 0 failures each.
